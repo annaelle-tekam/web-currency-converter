@@ -6,7 +6,7 @@ A simple, functional, and interactive web application to convert amounts between
 - **Dynamic conversion** between three currencies: Canadian Dollar (CAD), US Dollar (USD), and Euro (EUR).
 - **Data validation**: Input checks to prevent negative, zero, or invalid amounts (`isNaN`).
 - **Event handling**: Form submission managed via JavaScript without page reloads (`preventDefault`).
-- **Clean layout**: Structured using a table and native HTML attributes (`align`, `cellpadding`, `bgcolor`) for a tidy interface.
+- **Clean layout**: Structured using a table for a tidy interface.
 
 # Technologies Used
 - **HTML5**: Form structure, currency selectors, layout table, and native presentation attributes.
@@ -15,6 +15,6 @@ A simple, functional, and interactive web application to convert amounts between
 
 # Project Structure
 The code is neatly split into three separate files : 
--  indexcon.html
+-  indexconverter.html
 -  scriptcon.js 
 -  stylecon.css 
