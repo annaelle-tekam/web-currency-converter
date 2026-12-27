@@ -15,6 +15,6 @@ A simple, functional, and interactive web application to convert amounts between
 
 # Project Structure
 The code is neatly split into three separate files : 
-- index.html
--  script.js 
+-  indexcon.html
+-  scriptcon.js 
 -  stylecon.css 
