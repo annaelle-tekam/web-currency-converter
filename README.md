@@ -1,6 +1,6 @@
 # Currency Converter (CAD, USD, EUR)
 
-A simple, functional, and interactive web application to convert amounts between three currencies. This project was built exclusively with pure HTML and JavaScript, without external frameworks or external CSS.
+A simple, functional, and interactive web application to convert amounts between three currencies. This project was built with HTML, CSS and JavaScript, 
 
 # Features
 - **Dynamic conversion** between three currencies: Canadian Dollar (CAD), US Dollar (USD), and Euro (EUR).
