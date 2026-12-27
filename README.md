@@ -17,4 +17,4 @@ A simple, functional, and interactive web application to convert amounts between
 The code is neatly split into three separate files : 
 -  indexconverter.html
 -  scriptcon.js 
--  stylecon.css 
+-  formecon.css 
