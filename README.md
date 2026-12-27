@@ -11,8 +11,10 @@ A simple, functional, and interactive web application to convert amounts between
 # Technologies Used
 - **HTML5**: Form structure, currency selectors, layout table, and native presentation attributes.
 - **JavaScript (ES6)**: Calculation logic, DOM manipulation (`document.getElementById`), `submit` event handling, and dynamic output using template literals.
+- **CSS**: complete layout and formatting of the page.
 
 # Project Structure
-The code is neatly split into two separate files in the same directory:
--  index.html : HTML structure and link to the JS file
--  script.js  : Conversion logic and submit event handling
+The code is neatly split into three separate files : 
+- index.html
+-  script.js 
+-  stylecon.css 
